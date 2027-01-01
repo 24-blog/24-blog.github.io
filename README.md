@@ -8,8 +8,7 @@
 | feed | 6.65 kb |
 | post.txt | 327 b |
 
-<Mark>＊＊＊ 〜 ＊＊＊</Mark> kb
-
+<Mark>656 〜 698</Mark> kb
 
 ### Test
 https://24-blog.github.io/feed
