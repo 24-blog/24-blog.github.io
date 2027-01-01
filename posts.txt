@@ -1,5 +1,5 @@
 name: 235
-icon: icon.png
+icon: avatar.png
 ===
 2026-11-15 04:20
 Political Map
