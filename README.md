@@ -12,7 +12,7 @@
 
 
 ### Test
-https://24-blog.github.io/feed.html
+https://24-blog.github.io/feed
 
 
 > [!NOTE]
