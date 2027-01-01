@@ -4,11 +4,11 @@
 | :--- |:--- |
 | avatar | 16.8 〜 58 kb |
 | music | 605 kb |
-| index | 27.7 kb |
-| feed | 6.65 kb |
+| index.html | 27.7 kb |
+| feed.html | 6.65 kb |
 | post.txt | 327 b |
 
-<Mark>656 〜 698</Mark> kb
+Total∶<Mark>656 〜 698</Mark> kb
 
 ### Test
 https://24-blog.github.io/feed
