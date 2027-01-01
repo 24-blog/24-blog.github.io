@@ -2,8 +2,8 @@
 
 | Github.io | size |
 | :--- |:--- |
-| avatar | 16.8 〜 58 kb |
-| music | 605 kb |
+| webp / png | 16.8 〜 58 kb |
+| m4a | 605 kb |
 | index.html | 27.7 kb |
 | feed.html | 6.65 kb |
 | post.txt | 327 b |
