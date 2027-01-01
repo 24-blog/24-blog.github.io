@@ -1,0 +1,19 @@
+name: 235
+icon: icon.png
+===
+2026-11-15 04:20
+Political Map
+Adapted from∶Octant 3D MAP
+https://github.com/24-blog/o3d
+---
+2026-10-17 13:55
+Audio Credits
+BGM∶荒野を歩む者
+Composer∶H/MIX GALLERY
+https://www.hmix.net
+---
+2026-10-17 13:26
+Image Credits
+Illustration∶影に生きる
+Art∶シンテリ
+https://syntelligence.jp
