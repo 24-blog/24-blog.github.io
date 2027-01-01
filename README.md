@@ -14,6 +14,10 @@
 <Mark>＊＊＊ 〜 ＊＊＊</Mark> kb
 
 
+### Test
+https://24-blog.github.io/test
+
+
 > [!NOTE]
 > Political Map has been rebuilt based on
 > https://github.com/24-blog/o3d
